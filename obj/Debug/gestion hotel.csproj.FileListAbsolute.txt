@@ -1,0 +1,62 @@
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\bin\Debug\gestion hotel.exe.config
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\bin\Debug\gestion hotel.exe
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\bin\Debug\gestion hotel.pdb
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.csproj.AssemblyReference.cache
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Form1.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Properties.Resources.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.csproj.GenerateResource.cache
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.csproj.CoreCompileInputs.cache
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.exe
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.pdb
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Form2.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Catégories_de_chambres.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Clients.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Chambres.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Promotions.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Réservations.resources
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion hotel.csproj.AssemblyReference.cache
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion hotel.exe.config
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Form1.resources
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Form2.resources
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Catégories_de_chambres.resources
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Chambres.resources
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Clients.resources
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Promotions.resources
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Réservations.resources
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Properties.Resources.resources
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion hotel.csproj.GenerateResource.cache
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion hotel.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion hotel.exe
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion hotel.pdb
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\gestion hotel.exe.config
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\gestion hotel.exe
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\gestion hotel.pdb
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\Google.Protobuf.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\MySql.Data.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Buffers.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Memory.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\ZstdSharp.dll
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\Google.Protobuf.pdb
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\Google.Protobuf.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\MySql.Data.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Buffers.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Memory.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Administrateur\Downloads\gestion hotel\gestion hotel\obj\Debug\gestion .3E20FC2D.Up2Date
